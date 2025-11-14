@@ -1,0 +1,5 @@
+{
+  "name": "Nuestro Aniversario de 7 Meses",
+  "description": "Una aplicación web romántica para celebrar nuestro aniversario de 7 meses. Comienza con una pantalla de carga de un corazón llenándose, y luego muestra un contador de tiempo, poemas personalizados y notas de amor.",
+  "requestFramePermissions": []
+}
